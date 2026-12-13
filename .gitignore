@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.sqlite*
+*.db
+data/*.zip
+data/*.xlsx
+data/*.pkl
+data/*.csv
+dashboard/.openai/
+.env
+.env.*
+.DS_Store
