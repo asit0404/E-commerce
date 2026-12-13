@@ -8,7 +8,9 @@ data/*.zip
 data/*.xlsx
 data/*.pkl
 data/*.csv
+counterpoint-site.tar
 dashboard/.openai/
+dashboard/.git/
 .env
 .env.*
 .DS_Store

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 390" role="img">
+<title>Monthly net merchandise revenue in British pounds</title>
+<rect width="1080" height="390" rx="16" fill="#f6f7fc"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#1c2540">
+<text x="34" y="46" font-size="24" font-weight="bold">Net merchandise revenue</text>
+<text x="1040" y="45" font-size="17" text-anchor="end">December 2010 – November 2011</text>
+<path d="M34 330H1046" stroke="#d5d7ed"/>
+<rect x="52" y="215" width="52" height="115" rx="5" fill="#9890ef"/>
+<text x="78" y="203" font-size="16" text-anchor="middle">£758k</text>
+<text x="78" y="360" font-size="17" text-anchor="middle">Dec</text>
+<rect x="136" y="242" width="52" height="88" rx="5" fill="#9890ef"/>
+<text x="162" y="230" font-size="16" text-anchor="middle">£579k</text>
+<text x="162" y="360" font-size="17" text-anchor="middle">Jan</text>
+<rect x="220" y="254" width="52" height="76" rx="5" fill="#9890ef"/>
+<text x="246" y="242" font-size="16" text-anchor="middle">£499k</text>
+<text x="246" y="360" font-size="17" text-anchor="middle">Feb</text>
+<rect x="304" y="227" width="52" height="103" rx="5" fill="#9890ef"/>
+<text x="330" y="215" font-size="16" text-anchor="middle">£679k</text>
+<text x="330" y="360" font-size="17" text-anchor="middle">Mar</text>
+<rect x="388" y="257" width="52" height="73" rx="5" fill="#9890ef"/>
+<text x="414" y="245" font-size="16" text-anchor="middle">£482k</text>
+<text x="414" y="360" font-size="17" text-anchor="middle">Apr</text>
+<rect x="472" y="219" width="52" height="111" rx="5" fill="#9890ef"/>
+<text x="498" y="207" font-size="16" text-anchor="middle">£731k</text>
+<text x="498" y="360" font-size="17" text-anchor="middle">May</text>
+<rect x="556" y="220" width="52" height="110" rx="5" fill="#9890ef"/>
+<text x="582" y="208" font-size="16" text-anchor="middle">£724k</text>
+<text x="582" y="360" font-size="17" text-anchor="middle">Jun</text>
+<rect x="640" y="228" width="52" height="102" rx="5" fill="#9890ef"/>
+<text x="666" y="216" font-size="16" text-anchor="middle">£677k</text>
+<text x="666" y="360" font-size="17" text-anchor="middle">Jul</text>
+<rect x="724" y="224" width="52" height="106" rx="5" fill="#9890ef"/>
+<text x="750" y="212" font-size="16" text-anchor="middle">£701k</text>
+<text x="750" y="360" font-size="17" text-anchor="middle">Aug</text>
+<rect x="808" y="177" width="52" height="153" rx="5" fill="#9890ef"/>
+<text x="834" y="165" font-size="16" text-anchor="middle">£1,011k</text>
+<text x="834" y="360" font-size="17" text-anchor="middle">Sep</text>
+<rect x="892" y="169" width="52" height="161" rx="5" fill="#9890ef"/>
+<text x="918" y="157" font-size="16" text-anchor="middle">£1,062k</text>
+<text x="918" y="360" font-size="17" text-anchor="middle">Oct</text>
+<rect x="976" y="114" width="52" height="216" rx="5" fill="#5141cd"/>
+<text x="1002" y="102" font-size="16" text-anchor="middle">£1,427k</text>
+<text x="1002" y="360" font-size="17" text-anchor="middle">Nov</text>
+</g></svg>

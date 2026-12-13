@@ -1,0 +1,18 @@
+{
+  "source_rows": 541909,
+  "missing_customer_raw": 135080,
+  "exact_duplicates_raw": 5268,
+  "bad_date": 0,
+  "outside_window": 25525,
+  "non_merchandise": 2901,
+  "invalid_invoice": 0,
+  "invalid_quantity": 0,
+  "sign_conflict": 1294,
+  "invalid_price": 1138,
+  "duplicate_net_pence": 2042377,
+  "duplicates_removed": 4978,
+  "multi_timestamp_invoices": 43,
+  "retained_rows": 506073,
+  "retained_credits": 8321,
+  "retained_anonymous": 123727
+}

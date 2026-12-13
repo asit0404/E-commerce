@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore twelve months of online retail sales, merchandise credits, bestsellers and customer behaviour.">
+  <title>Counterpoint · E-commerce analysis</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+  <a href="#overview" class="brand"><svg viewBox="0 0 38 36" width="36" height="34" aria-hidden="true"><path d="M0 30 8 12h8L8 30z" fill="#aea7ff"/><path d="M11 30 23 3h8L19 30z" fill="#6053ed"/><path d="M22 30 30 12h8l-8 18z" fill="#322586"/></svg>Counterpoint</a>
+  <nav aria-label="Analysis"><a href="#overview">Overview</a><a href="#products">Products</a><a href="#customers">Customers</a></nav>
+  <button class="plain" id="about"><span data-icon="info"></span>Methodology</button>
+</div></header>
+<main class="wrap">
+  <div class="heading"><div><h1 id="title">Sales overview</h1><div class="period"><span data-icon="calendar"></span>Dec 2010 – Nov 2011 <i></i> GBP</div></div>
+    <div class="tools"><label class="market"><span data-icon="globe"></span><select aria-label="Market" id="market">
+      <option value="all">All markets</option><option value="uk">United Kingdom</option><option value="other">Outside the UK</option>
+    </select></label><button class="primary" id="download"><span data-icon="download"></span>Export CSV</button></div>
+  </div>
+  <div id="content"></div>
+  <noscript>Enable JavaScript to display the local charts, or open the CSVs in the reports folder.</noscript>
+  <footer><span>Adapted from D. Chen’s <a href="https://doi.org/10.24432/C5BW33">Online Retail</a> · UCI · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span><a href="https://github.com/asit0404/E-commerce">View project on GitHub</a></footer>
+</main>
+<dialog id="method">
+  <form method="dialog"><button aria-label="Close" class="plain">×</button></form>
+  <h2>How to read the data</h2>
+  <p>These records come from a UK online retailer. We use the 12 complete months from December 2010 through November 2011. December 2011 ends on the 9th and is excluded.</p>
+  <h3>Sales and orders</h3>
+  <p>Net revenue and net units subtract merchandise credits in the month recorded. Average order value divides gross sales by purchase invoices. A credit never creates an order. Amounts exclude non-product codes such as delivery and fees.</p>
+  <h3>Customers and timing</h3>
+  <p>Repeat customers made at least two purchases in the selected market during this period. Unidentified purchases count towards sales, but are excluded from buyer counts. Buying times use the earliest recorded timestamp on each invoice.</p>
+  <h3>Data quality</h3>
+  <p>Of 541,909 original lines, 506,073 remain. Removing 4,978 exact duplicates among eligible rows reduces estimated net revenue by £20,423.77. Some repeated lines may represent genuine purchases.</p>
+  <p><a href="https://github.com/asit0404/E-commerce/blob/main/README.md">Analysis notes and reproducible code</a></p>
+</dialog>
+<div id="tip" role="tooltip" hidden></div>
+</body>
+</html>
